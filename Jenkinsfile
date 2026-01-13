@@ -22,7 +22,7 @@ pipeline{
         {
             steps{
            
-                sh 'mvn compile'
+                bat 'mvn compile'
             }
         }
     
@@ -31,7 +31,7 @@ pipeline{
          
             steps{
               
-                sh 'mvn test'
+                bat 'mvn test'
             }
             post{
                 success{
@@ -43,7 +43,7 @@ pipeline{
         {
             steps{
       
-                sh 'mvn package'
+                bat 'mvn package'
             }
         }
     }
